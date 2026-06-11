@@ -3,34 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MWR Life 登録サポート</title>
-  <meta name="description" content="MWR Lifeの登録前準備から登録完了後の確認までを、初めての方にも分かりやすく案内するサポートページです。">
+  <title>登録手順</title>
+  <meta name="description" content="MWR Lifeの登録動画、登録後に届くメール確認、e-Walletメール、登録完了後の進め方をまとめた登録手順ページです。">
   <style>
     :root {
-      --ink: #17212b;
-      --muted: #66727f;
-      --line: #d9e1e7;
+      --ink: #18232d;
+      --muted: #66727d;
+      --line: #dbe4ea;
       --paper: #ffffff;
-      --mist: #f4f8fa;
+      --mist: #f4f8f8;
       --blue: #0b6f8f;
-      --teal: #159f9a;
-      --gold: #d8a444;
-      --rose: #c85f65;
-      --shadow: 0 18px 50px rgba(18, 39, 53, .14);
+      --teal: #119a92;
+      --gold: #d7a23a;
+      --coral: #c95d55;
+      --deep: #112f3b;
+      --shadow: 0 18px 46px rgba(18, 39, 53, .14);
     }
 
     * { box-sizing: border-box; }
 
-    html {
-      scroll-behavior: smooth;
-    }
+    html { scroll-behavior: smooth; }
 
     body {
       margin: 0;
       font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", Meiryo, system-ui, sans-serif;
       color: var(--ink);
       background: var(--paper);
-      line-height: 1.7;
+      line-height: 1.72;
     }
 
     a {
@@ -52,13 +51,13 @@
       position: sticky;
       top: 0;
       z-index: 20;
-      border-bottom: 1px solid rgba(217, 225, 231, .8);
-      background: rgba(255, 255, 255, .9);
+      border-bottom: 1px solid rgba(219, 228, 234, .86);
+      background: rgba(255, 255, 255, .92);
       backdrop-filter: blur(12px);
     }
 
     .nav {
-      height: 70px;
+      min-height: 70px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -69,26 +68,26 @@
       display: flex;
       align-items: center;
       gap: 12px;
-      font-weight: 800;
-      letter-spacing: 0;
+      font-weight: 900;
     }
 
     .brand-mark {
-      width: 38px;
-      height: 38px;
+      width: 40px;
+      height: 40px;
       display: grid;
       place-items: center;
       border-radius: 8px;
       color: #fff;
       background: linear-gradient(135deg, var(--blue), var(--teal));
       font-size: 13px;
+      letter-spacing: 0;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
       gap: 18px;
-      color: #3d4b57;
+      color: #3e4c57;
       font-size: 14px;
       white-space: nowrap;
     }
@@ -102,15 +101,13 @@
       padding: 0 18px;
       border: 1px solid transparent;
       border-radius: 8px;
-      font-weight: 800;
+      font-weight: 900;
       line-height: 1.2;
       cursor: pointer;
       transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
     }
 
-    .button:hover {
-      transform: translateY(-1px);
-    }
+    .button:hover { transform: translateY(-1px); }
 
     .button.primary {
       color: #fff;
@@ -150,13 +147,11 @@
       inset: 0;
       z-index: -1;
       background:
-        linear-gradient(90deg, rgba(9, 30, 41, .82), rgba(9, 30, 41, .46) 48%, rgba(9, 30, 41, .08)),
+        linear-gradient(90deg, rgba(9, 30, 41, .84), rgba(9, 30, 41, .48) 50%, rgba(9, 30, 41, .12)),
         linear-gradient(0deg, rgba(9, 30, 41, .78), rgba(9, 30, 41, .06) 42%);
     }
 
-    .hero-inner {
-      padding: 88px 0 56px;
-    }
+    .hero-inner { padding: 88px 0 56px; }
 
     .eyebrow {
       display: inline-flex;
@@ -165,7 +160,7 @@
       margin: 0 0 18px;
       color: #d8fbff;
       font-size: 14px;
-      font-weight: 800;
+      font-weight: 900;
     }
 
     .eyebrow::before {
@@ -176,7 +171,7 @@
     }
 
     h1 {
-      max-width: 760px;
+      max-width: 820px;
       margin: 0;
       font-size: clamp(38px, 6vw, 72px);
       line-height: 1.08;
@@ -184,7 +179,7 @@
     }
 
     .hero-copy {
-      max-width: 650px;
+      max-width: 680px;
       margin: 22px 0 0;
       color: #eef8fa;
       font-size: clamp(17px, 2.2vw, 21px);
@@ -209,9 +204,9 @@
     }
 
     .hero-stat {
-      min-height: 86px;
+      min-height: 88px;
       padding: 18px;
-      background: rgba(255, 255, 255, .92);
+      background: rgba(255, 255, 255, .93);
       color: var(--ink);
     }
 
@@ -222,9 +217,7 @@
       line-height: 1.2;
     }
 
-    section {
-      padding: 82px 0;
-    }
+    section { padding: 82px 0; }
 
     .section-head {
       display: grid;
@@ -239,7 +232,6 @@
       color: var(--teal);
       font-size: 13px;
       font-weight: 900;
-      letter-spacing: 0;
     }
 
     h2 {
@@ -255,22 +247,335 @@
       font-size: 16px;
     }
 
-    .steps {
+    .video-panel {
       display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 14px;
+      grid-template-columns: minmax(0, .75fr) minmax(300px, .7fr);
+      gap: 34px;
+      align-items: center;
     }
 
-    .step {
-      min-height: 230px;
+    .video-placeholder {
+      min-height: 340px;
+      display: grid;
+      place-items: center;
+      padding: 28px;
+      border: 1px dashed #9ab0bd;
+      border-radius: 8px;
+      color: #52626d;
+      text-align: center;
+      background:
+        linear-gradient(135deg, rgba(11, 111, 143, .08), rgba(215, 162, 58, .11)),
+        #fff;
+    }
+
+    .video-placeholder strong {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--blue);
+      font-size: 22px;
+    }
+
+    .video-frame {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #0d2029;
+      box-shadow: var(--shadow);
+    }
+
+    .video-frame video {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      display: block;
+      background: #0d2029;
+    }
+
+    .email-layout {
+      display: grid;
+      grid-template-columns: minmax(0, .82fr) minmax(320px, .68fr);
+      gap: 34px;
+      align-items: center;
+    }
+
+    .email-points {
+      display: grid;
+      gap: 12px;
+      margin-top: 26px;
+    }
+
+    .email-points div {
+      display: grid;
+      gap: 4px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+    }
+
+    .email-points strong {
+      color: var(--blue);
+      font-size: 15px;
+    }
+
+    .email-points span {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .email-card {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+      box-shadow: var(--shadow);
+    }
+
+    .email-top {
+      padding: 26px 28px;
+      color: #111;
+      font-size: clamp(28px, 4vw, 46px);
+      font-weight: 900;
+      line-height: 1.05;
+      background: #fff;
+    }
+
+    .email-banner {
+      min-height: 116px;
+      display: grid;
+      place-items: center;
       padding: 22px;
+      color: #fff;
+      text-align: center;
+      background:
+        linear-gradient(90deg, rgba(15, 118, 139, .82), rgba(31, 172, 162, .72)),
+        url("travel-guide.png") center / cover no-repeat;
+    }
+
+    .email-banner span {
+      display: block;
+      font-size: 38px;
+      font-weight: 900;
+      line-height: 1;
+    }
+
+    .email-banner small {
+      display: block;
+      margin-top: 8px;
+      color: #ffe0a2;
+      font-size: 20px;
+      font-weight: 900;
+    }
+
+    .email-body {
+      padding: 24px 28px 28px;
+      color: #4f555a;
+      font-size: 15px;
+      line-height: 1.65;
+    }
+
+    .email-body p {
+      margin: 0 0 16px;
+    }
+
+    .email-body a {
+      color: #315f7e;
+      text-decoration: underline;
+    }
+
+    .summary {
+      display: grid;
+      gap: 8px;
+      margin: 18px 0;
+      padding: 16px 0 4px;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .summary div {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 16px;
+      align-items: baseline;
+    }
+
+    .summary b {
+      font-weight: 600;
+    }
+
+    .summary .total {
+      margin-top: 6px;
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+    }
+
+    .email-note {
+      color: var(--coral);
+      font-size: 13px;
+    }
+
+    .ewallet-layout {
+      display: grid;
+      grid-template-columns: minmax(0, .72fr) minmax(320px, .78fr);
+      gap: 34px;
+      align-items: start;
+    }
+
+    .ewallet-image {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+      box-shadow: var(--shadow);
+    }
+
+    .ewallet-image img {
+      width: 100%;
+      height: auto;
+    }
+
+    .mail-types {
+      display: grid;
+      gap: 12px;
+      margin-top: 24px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .mail-types li {
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+      color: var(--muted);
+    }
+
+    .mail-types strong {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--blue);
+    }
+
+    .login-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .login-card {
+      min-height: 260px;
+      display: grid;
+      align-content: start;
+      gap: 14px;
+      padding: 24px;
       border: 1px solid var(--line);
       border-radius: 8px;
       background: #fff;
       box-shadow: 0 10px 28px rgba(20, 44, 57, .06);
     }
 
-    .number {
+    .login-card h3 {
+      margin: 0;
+      font-size: 20px;
+      line-height: 1.35;
+    }
+
+    .login-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .login-card .credential {
+      display: block;
+      padding: 12px;
+      border-radius: 8px;
+      color: #40515f;
+      background: var(--mist);
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    .login-card .button {
+      width: 100%;
+      margin-top: auto;
+    }
+
+    .manual-catalog {
+      display: grid;
+      gap: 18px;
+    }
+
+    .manual-group {
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+      box-shadow: 0 10px 28px rgba(20, 44, 57, .06);
+    }
+
+    .manual-group h3 {
+      margin: 0 0 14px;
+      font-size: 21px;
+      line-height: 1.35;
+    }
+
+    .manual-links {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .manual-link {
+      display: grid;
+      gap: 4px;
+      min-height: 74px;
+      padding: 14px 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      color: #40515f;
+      background: var(--mist);
+      transition: transform .2s ease, border-color .2s ease, background .2s ease;
+    }
+
+    .manual-link:hover {
+      transform: translateY(-1px);
+      border-color: rgba(11, 111, 143, .45);
+      background: #fff;
+    }
+
+    .manual-link strong {
+      color: var(--blue);
+      font-size: 15px;
+      line-height: 1.35;
+    }
+
+    .manual-link span {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .step,
+    .prep,
+    .faq {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+      box-shadow: 0 10px 28px rgba(20, 44, 57, .06);
+    }
+
+    .step {
+      min-height: 260px;
+      padding: 22px;
+    }
+
+    .number,
+    .prep-icon {
       width: 42px;
       height: 42px;
       display: grid;
@@ -278,9 +583,11 @@
       margin-bottom: 18px;
       border-radius: 8px;
       color: #fff;
-      background: var(--blue);
       font-weight: 900;
     }
+
+    .number { background: var(--blue); }
+    .prep-icon { background: var(--teal); }
 
     .step h3,
     .prep h3,
@@ -304,7 +611,7 @@
       margin-top: 14px;
       color: var(--blue);
       font-size: 14px;
-      font-weight: 800;
+      font-weight: 900;
     }
 
     .detail-link::after {
@@ -313,9 +620,7 @@
       color: var(--gold);
     }
 
-    .band {
-      background: var(--mist);
-    }
+    .band { background: var(--mist); }
 
     .prep-grid {
       display: grid;
@@ -324,28 +629,13 @@
     }
 
     .prep {
-      min-height: 174px;
+      min-height: 178px;
       padding: 24px;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: #fff;
-    }
-
-    .prep-icon {
-      width: 42px;
-      height: 42px;
-      display: grid;
-      place-items: center;
-      margin-bottom: 16px;
-      border-radius: 8px;
-      color: #fff;
-      background: var(--teal);
-      font-weight: 900;
     }
 
     .guide {
       display: grid;
-      grid-template-columns: minmax(0, .9fr) minmax(280px, .7fr);
+      grid-template-columns: minmax(0, .92fr) minmax(280px, .7fr);
       gap: 34px;
       align-items: center;
     }
@@ -403,7 +693,7 @@
 
     .notice {
       padding: 22px;
-      border-left: 5px solid var(--rose);
+      border-left: 5px solid var(--coral);
       border-radius: 8px;
       background: #fff7f5;
       color: #583a3d;
@@ -421,16 +711,11 @@
       gap: 16px;
     }
 
-    .faq {
-      padding: 24px;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: #fff;
-    }
+    .faq { padding: 24px; }
 
     .cta {
       color: #fff;
-      background: #102d39;
+      background: var(--deep);
     }
 
     .cta-box {
@@ -440,9 +725,7 @@
       align-items: center;
     }
 
-    .cta h2 {
-      max-width: 780px;
-    }
+    .cta h2 { max-width: 780px; }
 
     .cta p {
       max-width: 700px;
@@ -457,166 +740,322 @@
       font-size: 13px;
     }
 
-    @media (max-width: 940px) {
-      .nav-links {
-        display: none;
-      }
+    @media (max-width: 980px) {
+      .nav-links { display: none; }
 
       .section-head,
+      .video-panel,
+      .email-layout,
+      .ewallet-layout,
       .guide,
       .cta-box {
         grid-template-columns: 1fr;
       }
 
-      .steps {
-        grid-template-columns: repeat(2, 1fr);
-      }
+      .steps { grid-template-columns: repeat(2, 1fr); }
 
       .prep-grid,
+      .login-grid,
+      .manual-links,
       .faq-grid {
         grid-template-columns: 1fr;
       }
     }
 
     @media (max-width: 640px) {
-      .shell {
-        width: min(100% - 28px, 1120px);
-      }
+      .shell { width: min(100% - 28px, 1120px); }
 
-      .hero {
-        min-height: auto;
-      }
+      .hero { min-height: auto; }
 
-      .hero-inner {
-        padding: 92px 0 42px;
-      }
+      .hero-inner { padding: 92px 0 42px; }
 
-      .hero-actions {
-        flex-direction: column;
-      }
+      .hero-actions { flex-direction: column; }
 
-      .button {
-        width: 100%;
-      }
+      .button { width: 100%; }
 
       .hero-strip,
       .steps {
         grid-template-columns: 1fr;
       }
 
-      section {
-        padding: 58px 0;
-      }
+      section { padding: 58px 0; }
 
-      .guide-panel {
-        padding: 24px;
-      }
+      .guide-panel { padding: 24px; }
     }
   </style>
 </head>
 <body>
   <header class="topbar">
     <div class="shell nav">
-      <a class="brand" href="#top" aria-label="MWR Life 登録サポート">
+      <a class="brand" href="#top" aria-label="登録手順">
         <span class="brand-mark">MWR</span>
-        <span>登録サポート</span>
+        <span>登録手順</span>
       </a>
       <nav class="nav-links" aria-label="ページ内メニュー">
-        <a href="#flow">登録の流れ</a>
-        <a href="#prepare">準備するもの</a>
-        <a href="#manual">マニュアル</a>
-        <a href="#faq">FAQ</a>
+        <a href="#video">登録動画</a>
+        <a href="#email">メール確認</a>
+        <a href="#ewallet">e-Wallet</a>
+        <a href="#first">登録が完了したら</a>
+        <a href="#manual-index">PDF項目別</a>
+        <a href="#save">保存するもの</a>
       </nav>
     </div>
   </header>
 
   <main id="top">
-    <section class="hero" aria-label="MWR Life 登録サポート">
+    <section class="hero" aria-label="登録手順">
       <div class="shell hero-inner">
-        <p class="eyebrow">MWR Life registration guide</p>
-        <h1>旅の会員登録を、迷わず最後まで。</h1>
-        <p class="hero-copy">登録マニュアルの内容を、初めての方にも分かりやすい流れに整理しました。紹介リンクの確認からアカウント作成、パッケージ選択、支払い後のチェックまで、このページで全体像を掴めます。</p>
+        <p class="eyebrow">MWR Life registration flow</p>
+        <h1>登録手順</h1>
+        <p class="hero-copy">登録動画で申し込みの流れを確認し、登録後に届く2種類のメールを見て、完了後の進め方へつなげるページです。動画は編集後にこのページへ差し込みます。</p>
         <div class="hero-actions">
-          <a class="button primary" href="#flow">登録手順を見る</a>
+          <a class="button primary" href="#video">登録動画の枠を見る</a>
+          <a class="button secondary" href="#email">届くメールを見る</a>
           <a class="button secondary" href="MWR_registration_manual_260206_links_fixed.pdf">PDFマニュアルを開く</a>
         </div>
       </div>
-      <div class="hero-strip" aria-label="登録サポートの要点">
-        <div class="hero-stat"><strong>5 Steps</strong>登録完了までの流れを整理</div>
-        <div class="hero-stat"><strong>Before</strong>入力前に準備する情報を確認</div>
-        <div class="hero-stat"><strong>After</strong>完了後のログイン・保存もチェック</div>
+      <div class="hero-strip" aria-label="登録後に確認すること">
+        <div class="hero-stat"><strong>Gmail</strong>登録したGmailに届いたメールを確認</div>
+        <div class="hero-stat"><strong>Login</strong>メール内の案内を見てログイン確認</div>
+        <div class="hero-stat"><strong>Save</strong>ID・登録日・決済控えを安全に保存</div>
       </div>
     </section>
 
-    <section id="flow">
+    <section id="video">
+      <div class="shell video-panel">
+        <div>
+          <p class="label">REGISTRATION VIDEO</p>
+          <h2>登録の流れは、まず動画で確認します。</h2>
+          <p class="lead">申し込み前から登録完了までの流れを、動画で確認できます。動画を見終わったら、登録後に届く2種類のメール確認へ進んでください。</p>
+        </div>
+        <div class="video-frame" aria-label="登録手順動画">
+          <video controls preload="metadata">
+            <source src="MWR.mp4" type="video/mp4">
+            お使いのブラウザでは動画を再生できません。
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section id="email" class="band">
+      <div class="shell email-layout">
+        <div>
+          <p class="label">CHECK YOUR GMAIL</p>
+          <h2>申し込み後、登録したGmailに2種類のメールが届きます。</h2>
+          <p class="lead">まずGmailを開いて、MWR Lifeから届く登録完了メールと、e-Walletの登録メールを確認します。どちらも登録後の作業に必要なので、削除せず保存してください。</p>
+          <ul class="mail-types">
+            <li><strong>1. Welcome to MWR Life!</strong>ログイン先、登録メール、個人Webサイト、登録内容のサマリーが記載されています。</li>
+            <li><strong>2. eWallet Registration</strong>e-Walletを有効化するリンク、ユーザー名、初期パスワードが記載されています。</li>
+          </ul>
+          <div class="email-points">
+            <div><strong>確認する場所</strong><span>Gmailの受信トレイ、プロモーション、迷惑メール</span></div>
+            <div><strong>差出人の目印</strong><span>MWR Life Support、またはMWR Lifeからの案内メール</span></div>
+            <div><strong>保存するもの</strong><span>ログイン先URL、登録メール、個人Webサイト、決済内容</span></div>
+          </div>
+        </div>
+        <article class="email-card" aria-label="登録完了メールの見本">
+          <div class="email-top">Welcome to MWR Life!</div>
+          <div class="email-banner">
+            <span>MWR Life</span>
+            <small>Making Wishes Real</small>
+          </div>
+          <div class="email-body">
+            <p>Dear Haruka,</p>
+            <p>Welcome to the team and congratulations on becoming a Lifestyle Ambassador!</p>
+            <p>Use your login details to access your Biz Center at <a href="#">MWRLife.com</a> and Mobile App, which you can download from <a href="#">MWRMobile.com</a>.</p>
+            <p>Email: <a href="#">haruka.sample@gmail.com</a></p>
+            <p>Your personal business website is <a href="#">www.MWRLife.com/haruka1234</a></p>
+            <div class="summary">
+              <div><span>Business Enrollment:</span><b>$99.00</b></div>
+              <div><span>Membership Activation:</span><b>$120.00</b></div>
+              <div><span>Travel Advantage Elite:</span><b>$119.97</b></div>
+              <div><span>Turbo Add-On:</span><b>$249.97</b></div>
+              <div class="total"><span>Total:</span><b>$588.94</b></div>
+            </div>
+            <p class="email-note">※これは見本です。名前・メールアドレス・URLは架空のものに差し替えています。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="ewallet">
+      <div class="shell ewallet-layout">
+        <div>
+          <p class="label">EWALLET REGISTRATION</p>
+          <h2>e-Walletメールでは、ユーザー名とパスワードを必ず確認します。</h2>
+          <p class="lead">e-Walletメールには、6桁の専用ユーザー名と仮パスワードが入ります。赤枠のパスワードをコピー＆ペーストし、メール内の青い文字のリンクをクリックすると、e-Walletの登録画面に移動します。</p>
+          <ul class="guide-list">
+            <li><span class="check">✓</span><span>有効化リンクは、メール内では青い文字で表示されます。</span></li>
+            <li><span class="check">✓</span><span>赤枠のパスワードは大文字・小文字を区別するので、そのまま正確にコピーします。</span></li>
+            <li><span class="check">✓</span><span>このLPでは安全のため、青いリンク部分はクリックできない画像として表示しています。</span></li>
+          </ul>
+        </div>
+        <div class="ewallet-image">
+          <img src="ewallet-email-sample.svg" alt="e-Wallet登録メールの見本。パスワード部分を赤枠と矢印で強調。">
+        </div>
+      </div>
+    </section>
+
+    <section id="ewallet-guide" class="band">
       <div class="shell">
         <div class="section-head">
           <div>
-            <p class="label">REGISTRATION FLOW</p>
-            <h2>登録は、先に全体像を見てから進めるとスムーズです。</h2>
+            <p class="label">EWALLET PDF GUIDE</p>
+            <h2>eウォレット関連の操作</h2>
           </div>
-          <p class="lead">マニュアルでは複数の画面に分かれている手順を、LP上では5つの流れにまとめています。作業前に紹介者情報と決済情報を手元に置いてください。</p>
+          <p class="lead">eウォレットの設定、プリペイドカード申請、カード有効化、出金方法をPDFの該当ページから直接確認できます。</p>
+        </div>
+        <div class="manual-catalog">
+          <article class="manual-group">
+            <h3>eウォレット関連</h3>
+            <div class="manual-links">
+              <a class="manual-link" href="14₋e-wallet設定.pdf"><strong>eウォレットの設定方法</strong><span>40-48ページ</span></a>
+              <a class="manual-link" href="15₋プリペイドカード申請.pdf"><strong>プリペイドカードの申請方法</strong><span>50-52ページ</span></a>
+              <a class="manual-link" href="16₋カード有効化.pdf"><strong>カード到着後の有効化手順</strong><span>53ページ</span></a>
+              <a class="manual-link" href="17₋e-walletの出金方法.pdf"><strong>eウォレットからの出金方法</strong><span>54-60ページ</span></a>
+              <a class="manual-link" href="18₋BTCの出金方法.pdf"><strong>BTCでの出金方法</strong><span>61-64ページ</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="first">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <p class="label">AFTER REGISTRATION</p>
+            <h2>登録が完了したら</h2>
+          </div>
+          <p class="lead">登録後は、届いたメールに記載された情報を使って3つのサイトを確認します。ビジネス管理サイトと旅行予約サイトは登録メール・パスワード、報酬管理サイトはe-Walletメールに届く6桁ユーザー名・仮パスワードでログインします。</p>
         </div>
 
-        <div class="steps">
-          <article class="step">
+        <div class="login-grid">
+          <article class="login-card">
             <div class="number">1</div>
-            <h3>紹介リンクを開く</h3>
-            <p>紹介者から届いた登録リンク、またはMWR Lifeの登録ページを開きます。紹介者名・番号が正しく表示されているか最初に確認します。</p>
-            <a class="detail-link" href="MWR_registration_manual_260206_links_fixed.pdf#page=3">リンク一覧を確認</a>
+            <h3>ビジネス管理サイト</h3>
+            <span class="credential">登録メール・パスワードでログイン</span>
+            <p>登録情報、ビジネス関連の管理、紹介用ページなどを確認するサイトです。</p>
+            <a class="button primary" href="https://www.mwrlife.com" target="_blank" rel="noopener">MWR Lifeを開く</a>
           </article>
-          <article class="step">
+          <article class="login-card">
             <div class="number">2</div>
-            <h3>アカウント情報を入力</h3>
-            <p>氏名、メールアドレス、電話番号、住所などを入力します。ログインで使うメールとパスワードは必ず控えておきます。</p>
-            <a class="detail-link" href="MWR_registration_manual_260206_links_fixed.pdf#page=7">入力画面を確認</a>
+            <h3>旅行予約サイト</h3>
+            <span class="credential">登録メール・パスワードでログイン</span>
+            <p>旅行予約やTravel Advantageの内容を確認するサイトです。</p>
+            <a class="button primary" href="https://traveladvantage.com" target="_blank" rel="noopener">Travel Advantageを開く</a>
           </article>
-          <article class="step">
+          <article class="login-card">
             <div class="number">3</div>
-            <h3>パッケージを選択</h3>
-            <p>希望する会員プランや初回パッケージを選択します。金額、更新条件、入力内容を確定前にもう一度見直します。</p>
-            <a class="detail-link" href="MWR_registration_manual_260206_links_fixed.pdf#page=24">選択内容を確認</a>
-          </article>
-          <article class="step">
-            <div class="number">4</div>
-            <h3>支払いを完了</h3>
-            <p>カード情報などの決済情報を入力します。送信後に画面を閉じず、完了メッセージまたは確認メールを待ちます。</p>
-            <a class="detail-link" href="MWR_registration_manual_260206_links_fixed.pdf#page=30">支払い手順を確認</a>
-          </article>
-          <article class="step">
-            <div class="number">5</div>
-            <h3>ログインして保存</h3>
-            <p>登録後はMWR Life、関連ログイン、eWalletなどの情報を整理します。ID、メール、パスワード、登録日を安全な場所に保存します。</p>
-            <a class="detail-link" href="MWR_registration_manual_260206_links_fixed.pdf#page=37">登録後の確認へ</a>
+            <h3>報酬管理サイト</h3>
+            <span class="credential">専用ユーザー名・仮パスワードでログイン</span>
+            <p>e-Walletメールに届く6桁ユーザー名と仮パスワードを使って、報酬管理サイトへ進みます。</p>
+            <a class="button primary" href="https://mwrlife.globalewallet.com" target="_blank" rel="noopener">e-Walletを開く</a>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="prepare" class="band">
+    <section id="manual-index">
       <div class="shell">
         <div class="section-head">
           <div>
-            <p class="label">CHECK BEFORE START</p>
-            <h2>入力前に準備しておくもの</h2>
+            <p class="label">PDF INDEX</p>
+            <h2>登録マニュアルを項目ごとに確認する</h2>
           </div>
-          <p class="lead">登録画面の途中で探しものをしなくてよいように、必要な情報を先に揃えておきます。</p>
+          <p class="lead">必要な項目を選ぶと、PDFの該当ページを直接開けます。ページ範囲があるものは、範囲の先頭ページに移動します。</p>
+        </div>
+
+        <div class="manual-catalog">
+          <article class="manual-group">
+            <h3>1. 新規登録方法</h3>
+            <div class="manual-links">
+              <a class="manual-link" href="01₋新規登録方法.pdf"><strong>新規登録方法</strong><span>5-12ページ</span></a>
+              <a class="manual-link" href="02₋USDT登録方法.pdf"><strong>USDTでの登録方法</strong><span>13-15ページ</span></a>
+              <a class="manual-link" href="03₋トークン登録方法.pdf"><strong>トークンでの登録方法</strong><span>19-20ページ</span></a>
+            </div>
+          </article>
+
+          <article class="manual-group">
+            <h3>2. トークンの操作</h3>
+            <div class="manual-links">
+              <a class="manual-link" href="04₋トークンの買い方.pdf"><strong>トークンの買い方</strong><span>21-22ページ</span></a>
+              <a class="manual-link" href="05₋トークンの送り方.pdf"><strong>トークンの送り方</strong><span>23ページ</span></a>
+            </div>
+          </article>
+
+          <article class="manual-group">
+            <h3>3. 紹介リンクの作成</h3>
+            <div class="manual-links">
+              <a class="manual-link" href="06₋紹介リンク作成₋方法1.pdf"><strong>紹介リンクの作成 方法1</strong><span>24ページ</span></a>
+              <a class="manual-link" href="07₋紹介リンク作成₋方法2.pdf"><strong>紹介リンクの作成 方法2</strong><span>25ページ</span></a>
+            </div>
+          </article>
+
+          <article class="manual-group">
+            <h3>4. サイト利用・組織配置</h3>
+            <div class="manual-links">
+              <a class="manual-link" href="08₋ログイン後トップページ.pdf"><strong>ログイン後のトップページ紹介</strong><span>26ページ</span></a>
+              <a class="manual-link" href="09₋組織配置.pdf"><strong>組織配置</strong><span>27-28ページ</span></a>
+            </div>
+          </article>
+
+          <article class="manual-group">
+            <h3>5. バックオフィスからの出金方法</h3>
+            <div class="manual-links">
+              <a class="manual-link" href="10₋バックオフィス出金.pdf"><strong>バックオフィスからの出金方法</strong><span>29-30ページ</span></a>
+            </div>
+          </article>
+
+          <article class="manual-group">
+            <h3>6. 月会費の支払い</h3>
+            <div class="manual-links">
+              <a class="manual-link" href="11₋月会費支払い.pdf"><strong>月会費の支払い方法</strong><span>31-33ページ / 基本</span></a>
+              <a class="manual-link" href="12₋トークン支払い・クレジット支払い.pdf"><strong>トークン支払い・クレジット支払い</strong><span>34-36ページ / 支払い完了確認を含む</span></a>
+            </div>
+          </article>
+
+          <article class="manual-group">
+            <h3>7. アップグレード</h3>
+            <div class="manual-links">
+              <a class="manual-link" href="13₋アップグレード.pdf"><strong>エリートからターボ会員へのアップグレード</strong><span>37-39ページ</span></a>
+            </div>
+          </article>
+
+          <article class="manual-group">
+            <h3>8. サポートデスク</h3>
+            <div class="manual-links">
+              <a class="manual-link" href="19₋サポートディスク.pdf"><strong>サポートデスクの説明</strong><span>65ページ</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="save" class="band">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <p class="label">SAVE THESE</p>
+            <h2>あとで困らないために、登録情報を一か所にまとめます。</h2>
+          </div>
+          <p class="lead">メールやスクリーンショットが散らばると、ログインや確認が必要な時に探す手間が増えます。スマホのメモ、パスワード管理アプリ、印刷メモなど、自分が見返せる場所に残してください。</p>
         </div>
         <div class="prep-grid">
           <article class="prep">
             <div class="prep-icon">ID</div>
-            <h3>紹介者情報</h3>
-            <p>紹介者名、紹介者ID、登録リンクを確認します。違う紹介者が表示される場合は入力を進めず確認してください。</p>
+            <h3>ログイン情報</h3>
+            <p>登録メールアドレス、パスワード、会員IDや登録番号を保存します。パスワードは人に送らず、自分だけが確認できる場所に保管します。</p>
           </article>
           <article class="prep">
             <div class="prep-icon">@</div>
-            <h3>連絡先情報</h3>
-            <p>受信できるメールアドレス、携帯番号、英字表記の氏名、住所を準備します。</p>
+            <h3>受信メール</h3>
+            <p>登録完了メール、ログイン案内、決済に関するメールを削除せず残します。メール内のリンクが必要になることがあります。</p>
           </article>
           <article class="prep">
             <div class="prep-icon">¥</div>
-            <h3>決済情報</h3>
-            <p>利用するカード、請求先住所、決済後の控えを保存する場所を用意しておきます。</p>
+            <h3>決済控え</h3>
+            <p>支払い完了画面、注文番号、決済金額、登録日を控えます。カード明細と照合できるようにしておくと安心です。</p>
           </article>
         </div>
       </div>
@@ -626,20 +1065,20 @@
       <div class="shell guide">
         <div class="guide-panel">
           <p class="label">PDF MANUAL BASED</p>
-          <h2>登録マニュアルを、LPとして読みやすく再構成しました。</h2>
-          <p class="lead">詳細な画面キャプチャや個別の入力例はPDFで確認し、このページでは「どの順番で、何に注意して進むか」を把握できます。</p>
+          <h2>詳しい画面操作は、PDFマニュアルを見ながら進められます。</h2>
+          <p class="lead">このLPは、登録した人が最初に迷いやすい確認事項を短く整理した案内ページです。実際の画面キャプチャや細かな入力例はPDFマニュアルで確認してください。</p>
           <ul class="guide-list">
-            <li><span class="check">✓</span><span>登録ページ、ログインページ、関連ウォレットの位置づけを整理</span></li>
-            <li><span class="check">✓</span><span>JOIN NOWから登録完了までの流れを初見向けに翻訳</span></li>
-            <li><span class="check">✓</span><span>登録後に控えるべき情報と確認メールのチェックを明確化</span></li>
+            <li><span class="check">✓</span><span>登録完了後にログインできるかを確認する</span></li>
+            <li><span class="check">✓</span><span>登録メール、ID、決済控えを保存する</span></li>
+            <li><span class="check">✓</span><span>次に見るページや設定項目を紹介者に確認する</span></li>
           </ul>
           <div class="hero-actions">
             <a class="button primary" href="MWR_registration_manual_260206_links_fixed.pdf">PDFマニュアルを見る</a>
-            <a class="button secondary" href="#faq">よくある不安を見る</a>
+            <a class="button secondary" href="#faq">よくある質問を見る</a>
           </div>
         </div>
         <div class="image-frame">
-          <img src="travel-guide.png" alt="旅先でくつろぐイメージ">
+          <img src="travel-guide.png" alt="旅の登録ガイドを確認するイメージ">
         </div>
       </div>
     </section>
@@ -649,14 +1088,14 @@
         <div class="section-head">
           <div>
             <p class="label">IMPORTANT NOTES</p>
-            <h2>登録時に間違いやすいポイント</h2>
+            <h2>最初につまずきやすいポイント</h2>
           </div>
-          <p class="lead">画面を進める前に、次の3点だけは必ず確認してください。</p>
+          <p class="lead">登録後すぐに確認しておくと、あとで慌てずに済むポイントです。</p>
         </div>
         <div class="prep-grid">
-          <div class="notice"><strong>紹介者表示</strong>紹介者情報が想定と違う場合は、決済まで進めず一度止まって確認します。</div>
-          <div class="notice"><strong>メール受信</strong>登録完了メールやログイン案内が届くため、迷惑メールフォルダも確認できるアドレスを使います。</div>
-          <div class="notice"><strong>保存</strong>ログイン情報、登録番号、決済控えはあとで必要になります。完了画面をスクリーンショットで残すと安心です。</div>
+          <div class="notice"><strong>メールが届かない</strong>入力したメールアドレス、迷惑メールフォルダ、受信設定を確認します。登録時のメールアドレスがログインにも使われる場合があります。</div>
+          <div class="notice"><strong>ログインできない</strong>大文字・小文字、全角・半角、余分なスペースを確認します。パスワードを保存したメモも見直してください。</div>
+          <div class="notice"><strong>情報を共有しすぎない</strong>確認のために紹介者へ連絡する時も、パスワードやカード番号は送らないようにします。</div>
         </div>
       </div>
     </section>
@@ -668,28 +1107,28 @@
             <p class="label">FAQ</p>
             <h2>よくある質問</h2>
           </div>
-          <p class="lead">登録前後で聞かれやすいことを、短く確認できるようにしました。</p>
+          <p class="lead">登録後に聞かれやすいことを、短く確認できるようにしました。</p>
         </div>
         <div class="faq-grid">
           <article class="faq">
-            <h3>どこから登録を始めればいいですか？</h3>
-            <p>紹介者から届いた登録リンク、またはMWR Lifeの登録ページから始めます。最初に紹介者情報が正しいか確認してください。</p>
-            <a class="detail-link" href="MWR_registration_manual_260206_links_fixed.pdf#page=3">登録リンクを確認</a>
+            <h3>登録が終わったら、まず何をすればいいですか？</h3>
+            <p>完了画面を保存し、メールを確認し、ログインできるか試してください。この3つができていれば、次の案内へ進みやすくなります。</p>
+            <a class="detail-link" href="#first">最初の手順に戻る</a>
           </article>
           <article class="faq">
-            <h3>登録途中で迷ったらどうしますか？</h3>
-            <p>決済前なら一度止めて、PDFマニュアルの該当画面と照合します。特に紹介者・金額・メールアドレスは慎重に見ます。</p>
-            <a class="detail-link" href="#flow">登録の流れに戻る</a>
+            <h3>どの情報を控えておけばいいですか？</h3>
+            <p>登録メール、パスワード、会員ID、登録日、決済控え、登録完了メールを保存します。パスワードは安全な場所で管理してください。</p>
+            <a class="detail-link" href="#save">保存リストを見る</a>
           </article>
           <article class="faq">
-            <h3>登録後に何を保存すればいいですか？</h3>
-            <p>登録メール、ログインID、パスワード、登録日、決済控え、eWallet関連情報を保存します。</p>
-            <a class="detail-link" href="MWR_registration_manual_260206_links_fixed.pdf#page=37">登録後の確認を見る</a>
+            <h3>メールが届かない時はどうしますか？</h3>
+            <p>迷惑メールフォルダ、受信拒否設定、入力したメールアドレスを確認します。見つからない場合は紹介者へ状況を共有してください。</p>
+            <a class="detail-link" href="#manual">PDFマニュアルを見る</a>
           </article>
           <article class="faq">
-            <h3>このページは公開用LPとして使えますか？</h3>
-            <p>はい。紹介リンクや問い合わせ先を差し替えれば、登録前の案内ページとして使えます。</p>
-            <a class="detail-link" href="#manual">PDFマニュアル導線を見る</a>
+            <h3>このページは登録者向けに共有できますか？</h3>
+            <p>はい。登録が完了した方へ送る「最初に見るページ」として使えます。必要に応じて紹介者の連絡先や専用リンクを追加してください。</p>
+            <a class="detail-link" href="#top">ページ上部へ戻る</a>
           </article>
         </div>
       </div>
@@ -699,16 +1138,16 @@
       <div class="shell cta-box">
         <div>
           <p class="label">START WITH CONFIDENCE</p>
-          <h2>準備ができたら、登録手順を確認しながら進めましょう。</h2>
-          <p>このページを開いたまま作業すると、登録前・登録中・登録後の確認をまとめてチェックできます。</p>
+          <h2>登録後の確認ができたら、次の案内へ進みましょう。</h2>
+          <p>このページを見ながら、ログイン・メール・保存の3点を確認してください。確認が終わったら、紹介者からの次の案内やPDFマニュアルに沿って進めます。</p>
         </div>
-        <a class="button primary" href="#flow">手順に戻る</a>
+        <a class="button primary" href="#first">手順に戻る</a>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="shell">MWR Life 登録サポートページ / Based on registration manual 260206</div>
+    <div class="shell">MWR Life 登録後スタートガイド / Based on registration manual 260206</div>
   </footer>
 </body>
 </html>
